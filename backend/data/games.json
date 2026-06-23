@@ -1,0 +1,2034 @@
+[
+  {
+    "id": "61ef494e-b36f-497f-b3c9-45795fd2e6c8",
+    "title": "🌍 Ultimate Geography",
+    "createdAt": "2026-06-23T06:42:59.647Z",
+    "questions": [
+      {
+        "id": "a18e3b1d-23c9-410a-996c-44cd8cfacab8",
+        "question": "What is the capital of Japan?",
+        "answer": "Tokyo",
+        "points": 300
+      },
+      {
+        "id": "1cac8941-51b4-4121-b745-e7fbda4c1b43",
+        "question": "Which country is home to the Kangaroo?",
+        "answer": "Australia",
+        "points": 100
+      },
+      {
+        "id": "530bd576-92c2-4658-bc14-3fcedc6e3842",
+        "question": "What is the smallest country in the world?",
+        "answer": "Vatican City",
+        "points": 100
+      },
+      {
+        "id": "d1d18133-53c7-4946-acbb-f360f496e0f1",
+        "question": "The Amazon River flows through which continent?",
+        "answer": "South America",
+        "points": 200
+      },
+      {
+        "id": "8cbe1664-3e8f-40a4-a9d1-2ed2ffd6168a",
+        "question": "What is the capital of Canada?",
+        "answer": "Ottawa",
+        "points": 200
+      },
+      {
+        "id": "0c3949c7-2907-4775-aecf-b47c530d5bbf",
+        "question": "Which desert is the largest in the world?",
+        "answer": "Antarctica (or Sahara for hot)",
+        "points": 200
+      },
+      {
+        "id": "54983c2b-27cc-445f-8190-1912c9c2307f",
+        "question": "Mount Everest is located in which two countries?",
+        "answer": "Nepal & China",
+        "points": 300
+      },
+      {
+        "id": "22eebd43-566b-4c68-8888-da78430b9d97",
+        "question": "Which continent is known as the 'Dark Continent'?",
+        "answer": "Africa",
+        "points": 300
+      },
+      {
+        "id": "2cd2d709-415c-401b-9855-fb7753e8eb79",
+        "question": "What is the longest river in Europe?",
+        "answer": "Volga",
+        "points": 200
+      },
+      {
+        "id": "a262a5fb-89a8-433b-8ed2-0adcfd137ebe",
+        "question": "What is the official language of Brazil?",
+        "answer": "Portuguese",
+        "points": 500
+      },
+      {
+        "id": "597543b0-df92-40ef-87c1-6e79dbce9f8c",
+        "question": "What is the capital of Japan? (Part 2)",
+        "answer": "Tokyo",
+        "points": 500
+      },
+      {
+        "id": "485e4765-ac6f-4245-a237-1ecaa108454f",
+        "question": "Which country is home to the Kangaroo? (Part 2)",
+        "answer": "Australia",
+        "points": 300
+      },
+      {
+        "id": "42cfb92f-85e1-4217-a2d7-6c1b7f6dfd74",
+        "question": "What is the smallest country in the world? (Part 2)",
+        "answer": "Vatican City",
+        "points": 200
+      },
+      {
+        "id": "75bb9909-efaf-4869-baa2-371e4fd210fb",
+        "question": "The Amazon River flows through which continent? (Part 2)",
+        "answer": "South America",
+        "points": 400
+      },
+      {
+        "id": "914441f1-7821-4897-b92d-655cfd47db54",
+        "question": "What is the capital of Canada? (Part 2)",
+        "answer": "Ottawa",
+        "points": 300
+      },
+      {
+        "id": "5ec8f1df-c97f-4204-a480-ec466102fc86",
+        "question": "Which desert is the largest in the world? (Part 2)",
+        "answer": "Antarctica (or Sahara for hot)",
+        "points": 300
+      },
+      {
+        "id": "1ed50fb2-6929-4e6d-a091-aea18b729399",
+        "question": "Mount Everest is located in which two countries? (Part 2)",
+        "answer": "Nepal & China",
+        "points": 100
+      },
+      {
+        "id": "dfe7ce58-d868-471a-a01b-d4a3fbc8fe87",
+        "question": "Which continent is known as the 'Dark Continent'? (Part 2)",
+        "answer": "Africa",
+        "points": 200
+      },
+      {
+        "id": "9bada4b7-45fc-484c-bf73-ce12d52b6c64",
+        "question": "What is the longest river in Europe? (Part 2)",
+        "answer": "Volga",
+        "points": 200
+      },
+      {
+        "id": "c28a9b08-440d-4539-8acb-a722d3a49b08",
+        "question": "What is the official language of Brazil? (Part 2)",
+        "answer": "Portuguese",
+        "points": 100
+      }
+    ]
+  },
+  {
+    "id": "25a000ce-6d3c-40f9-b89b-e83dec5efe9d",
+    "title": "🔬 Biology & Life Sciences",
+    "createdAt": "2026-06-23T06:26:19.648Z",
+    "questions": [
+      {
+        "id": "4e774d00-1f00-4461-86c0-5dc67950d41f",
+        "question": "What is the powerhouse of the cell?",
+        "answer": "Mitochondria",
+        "points": 200
+      },
+      {
+        "id": "5e724f6d-ee63-40a7-b254-c3250dc9f6a7",
+        "question": "What gas do plants absorb during photosynthesis?",
+        "answer": "Carbon Dioxide",
+        "points": 200
+      },
+      {
+        "id": "9f644826-d320-4cb2-af0c-6a620777fde8",
+        "question": "What is the human body's largest organ?",
+        "answer": "Skin",
+        "points": 400
+      },
+      {
+        "id": "077f3029-ed27-4164-9cdb-ca863e1077f7",
+        "question": "How many chambers does the human heart have?",
+        "answer": "Four",
+        "points": 500
+      },
+      {
+        "id": "8b1f9cb9-43f9-40c4-9517-bbf6e12d147b",
+        "question": "What molecule carries genetic information?",
+        "answer": "DNA",
+        "points": 200
+      },
+      {
+        "id": "2a200dac-cf69-4f8d-a063-3fb883015f8f",
+        "question": "Which blood type is the universal donor?",
+        "answer": "O Negative",
+        "points": 300
+      },
+      {
+        "id": "10730299-860a-4a24-bab6-1e486689c22f",
+        "question": "What is the study of mushrooms called?",
+        "answer": "Mycology",
+        "points": 100
+      },
+      {
+        "id": "448dc1d5-4851-48f2-a989-a3f51843528f",
+        "question": "What are the structural units of proteins?",
+        "answer": "Amino Acids",
+        "points": 500
+      },
+      {
+        "id": "0bd0cf94-18cc-474b-9050-a1c9169d115b",
+        "question": "What animal is the fastest land animal?",
+        "answer": "Cheetah",
+        "points": 300
+      },
+      {
+        "id": "af948b64-5b8e-4392-bdb8-1f2409332870",
+        "question": "What pigment gives leaves their green color?",
+        "answer": "Chlorophyll",
+        "points": 400
+      },
+      {
+        "id": "03734318-31be-43ed-9c4d-78e25333ea81",
+        "question": "What is the powerhouse of the cell? (Part 2)",
+        "answer": "Mitochondria",
+        "points": 100
+      },
+      {
+        "id": "bea9d2b2-b326-41a1-b562-73e362e6576c",
+        "question": "What gas do plants absorb during photosynthesis? (Part 2)",
+        "answer": "Carbon Dioxide",
+        "points": 300
+      },
+      {
+        "id": "5fa555d8-f350-41da-b4ea-ddba30e08fb2",
+        "question": "What is the human body's largest organ? (Part 2)",
+        "answer": "Skin",
+        "points": 300
+      },
+      {
+        "id": "d419f31b-1d91-4f5f-9ff1-75e00900a532",
+        "question": "How many chambers does the human heart have? (Part 2)",
+        "answer": "Four",
+        "points": 300
+      },
+      {
+        "id": "df0791c3-82e4-4904-8725-7fd30fb61c3f",
+        "question": "What molecule carries genetic information? (Part 2)",
+        "answer": "DNA",
+        "points": 500
+      },
+      {
+        "id": "f8497bfe-2143-4056-8145-4268f791baa7",
+        "question": "Which blood type is the universal donor? (Part 2)",
+        "answer": "O Negative",
+        "points": 400
+      },
+      {
+        "id": "7742f36d-8463-4c8d-a08e-fcbb060c68d2",
+        "question": "What is the study of mushrooms called? (Part 2)",
+        "answer": "Mycology",
+        "points": 200
+      },
+      {
+        "id": "6382bd2a-6fde-4f5c-b6eb-fd3516857fdc",
+        "question": "What are the structural units of proteins? (Part 2)",
+        "answer": "Amino Acids",
+        "points": 200
+      },
+      {
+        "id": "538df462-68c8-4530-9a0b-5c7081e837f4",
+        "question": "What animal is the fastest land animal? (Part 2)",
+        "answer": "Cheetah",
+        "points": 300
+      },
+      {
+        "id": "b954b6ec-4f89-4381-aaba-d7faaade83a4",
+        "question": "What pigment gives leaves their green color? (Part 2)",
+        "answer": "Chlorophyll",
+        "points": 200
+      }
+    ]
+  },
+  {
+    "id": "54385856-217f-498c-a3fc-7872c3e20f5f",
+    "title": "💻 Computer Science & Coding",
+    "createdAt": "2026-06-23T06:09:39.648Z",
+    "questions": [
+      {
+        "id": "3fed608a-532d-40b0-8c86-9cba607296f2",
+        "question": "What does HTML stand for?",
+        "answer": "HyperText Markup Language",
+        "points": 500
+      },
+      {
+        "id": "1a1bfb2f-e716-4f5e-8593-c4bf066bd5b8",
+        "question": "Who is known as the first computer programmer?",
+        "answer": "Ada Lovelace",
+        "points": 300
+      },
+      {
+        "id": "af1cc04a-b6bd-4ed7-84e3-1861a111352f",
+        "question": "What does 'HTTP' stand for?",
+        "answer": "HyperText Transfer Protocol",
+        "points": 200
+      },
+      {
+        "id": "20f74879-a3b3-47dc-a294-98f7da2954ee",
+        "question": "In programming, what is a 'bug'?",
+        "answer": "An error or flaw in the code",
+        "points": 500
+      },
+      {
+        "id": "8fb81517-6c1d-48e5-b2ce-b397db48d6d1",
+        "question": "What does RAM stand for?",
+        "answer": "Random Access Memory",
+        "points": 500
+      },
+      {
+        "id": "ee748010-8368-487c-b597-a22a143ebbb4",
+        "question": "Which programming language is named after a snake?",
+        "answer": "Python",
+        "points": 400
+      },
+      {
+        "id": "fa89d577-3356-4e35-a188-58b0db5e4ed1",
+        "question": "What base is the binary number system?",
+        "answer": "Base-2",
+        "points": 300
+      },
+      {
+        "id": "42964bb9-622e-41c4-bb56-db0ba2f559bd",
+        "question": "What does GUI stand for?",
+        "answer": "Graphical User Interface",
+        "points": 400
+      },
+      {
+        "id": "be9a461e-11db-4e43-8eae-c51700e0c2d8",
+        "question": "What company created the Java language?",
+        "answer": "Sun Microsystems",
+        "points": 500
+      },
+      {
+        "id": "4aefc1b6-71bf-4164-bfdc-b71fdff71c6c",
+        "question": "What does CPU stand for?",
+        "answer": "Central Processing Unit",
+        "points": 500
+      },
+      {
+        "id": "2aca6162-7118-45e3-91c8-e6e3cdb86a51",
+        "question": "What does HTML stand for? (Part 2)",
+        "answer": "HyperText Markup Language",
+        "points": 400
+      },
+      {
+        "id": "a41f751b-5e5b-4147-bfee-b5187cc392d3",
+        "question": "Who is known as the first computer programmer? (Part 2)",
+        "answer": "Ada Lovelace",
+        "points": 400
+      },
+      {
+        "id": "da201ae5-4ec5-4b59-8468-86dd129f37a1",
+        "question": "What does 'HTTP' stand for? (Part 2)",
+        "answer": "HyperText Transfer Protocol",
+        "points": 300
+      },
+      {
+        "id": "dd9f2529-71d2-4acb-a136-009c7d5c9534",
+        "question": "In programming, what is a 'bug'? (Part 2)",
+        "answer": "An error or flaw in the code",
+        "points": 300
+      },
+      {
+        "id": "fa015ab0-9951-40fd-b373-3f50b4def65a",
+        "question": "What does RAM stand for? (Part 2)",
+        "answer": "Random Access Memory",
+        "points": 100
+      },
+      {
+        "id": "f051f2b4-3c20-4e40-bd28-453ac22a805c",
+        "question": "Which programming language is named after a snake? (Part 2)",
+        "answer": "Python",
+        "points": 300
+      },
+      {
+        "id": "4f3b372f-eaf2-488a-9ae4-d2e08a0cf396",
+        "question": "What base is the binary number system? (Part 2)",
+        "answer": "Base-2",
+        "points": 200
+      },
+      {
+        "id": "9e49ae97-ed74-453a-b06c-631832d7b834",
+        "question": "What does GUI stand for? (Part 2)",
+        "answer": "Graphical User Interface",
+        "points": 500
+      },
+      {
+        "id": "89e25ce3-20ee-4546-9f2c-efdc3fc51250",
+        "question": "What company created the Java language? (Part 2)",
+        "answer": "Sun Microsystems",
+        "points": 100
+      },
+      {
+        "id": "00d2f8af-c4ec-442b-bada-c4c297342865",
+        "question": "What does CPU stand for? (Part 2)",
+        "answer": "Central Processing Unit",
+        "points": 200
+      }
+    ]
+  },
+  {
+    "id": "d646f103-2402-4dbf-a83b-7f1eb892a3b7",
+    "title": "🏛️ World History Legends",
+    "createdAt": "2026-06-23T05:52:59.648Z",
+    "questions": [
+      {
+        "id": "22b7b8dc-07ad-47b0-9449-4b4583f99740",
+        "question": "Who was the first President of the USA?",
+        "answer": "George Washington",
+        "points": 400
+      },
+      {
+        "id": "996fbd71-c493-4fd1-b6bd-22c4a3a9e1d2",
+        "question": "In what year did World War II end?",
+        "answer": "1945",
+        "points": 500
+      },
+      {
+        "id": "b26e5698-31ac-4059-9287-df3bfa093182",
+        "question": "Who built the great pyramids?",
+        "answer": "The Ancient Egyptians",
+        "points": 300
+      },
+      {
+        "id": "02a5ed2f-529d-4320-ad54-47b2550e1d9a",
+        "question": "Who painted the Mona Lisa?",
+        "answer": "Leonardo da Vinci",
+        "points": 400
+      },
+      {
+        "id": "fb488476-fb26-40b3-80d7-b48a9cf8740c",
+        "question": "What empire was ruled by Julius Caesar?",
+        "answer": "The Roman Empire",
+        "points": 500
+      },
+      {
+        "id": "87982cac-43ac-4ff7-a40b-9fa3d7da6652",
+        "question": "Who discovered America in 1492?",
+        "answer": "Christopher Columbus",
+        "points": 100
+      },
+      {
+        "id": "7bd3a11c-fb90-4e7b-8233-00ac428f5e27",
+        "question": "What was the name of the ship that sank in 1912?",
+        "answer": "RMS Titanic",
+        "points": 200
+      },
+      {
+        "id": "562327b0-c632-41b5-b5fe-eb91c8392b23",
+        "question": "Who was the famous queen of ancient Egypt?",
+        "answer": "Cleopatra",
+        "points": 100
+      },
+      {
+        "id": "0b0ce8cc-fdb9-48da-8c3f-3399308abb42",
+        "question": "Where was the first atomic bomb dropped?",
+        "answer": "Hiroshima, Japan",
+        "points": 200
+      },
+      {
+        "id": "51378bdd-55d6-4fe1-a548-d6fb65e9af67",
+        "question": "Who was the leader of the Soviet Union during WWII?",
+        "answer": "Joseph Stalin",
+        "points": 100
+      },
+      {
+        "id": "ec8500aa-3f0e-43e9-badd-d92cf9760340",
+        "question": "Who was the first President of the USA? (Part 2)",
+        "answer": "George Washington",
+        "points": 500
+      },
+      {
+        "id": "abbb54b4-126a-44ae-bd25-142e69501e88",
+        "question": "In what year did World War II end? (Part 2)",
+        "answer": "1945",
+        "points": 500
+      },
+      {
+        "id": "eb5f47d1-93f3-40d8-9161-572c45d5aeeb",
+        "question": "Who built the great pyramids? (Part 2)",
+        "answer": "The Ancient Egyptians",
+        "points": 100
+      },
+      {
+        "id": "4b6a0e11-682f-4fc0-bccc-fa2ed70996f7",
+        "question": "Who painted the Mona Lisa? (Part 2)",
+        "answer": "Leonardo da Vinci",
+        "points": 100
+      },
+      {
+        "id": "af160393-0127-4fe3-a55a-34b3410cb3c0",
+        "question": "What empire was ruled by Julius Caesar? (Part 2)",
+        "answer": "The Roman Empire",
+        "points": 200
+      },
+      {
+        "id": "5b96f314-aaf2-4848-9832-01f2e47bf560",
+        "question": "Who discovered America in 1492? (Part 2)",
+        "answer": "Christopher Columbus",
+        "points": 300
+      },
+      {
+        "id": "e4267709-4f8f-4a9f-879d-5788bb21ecde",
+        "question": "What was the name of the ship that sank in 1912? (Part 2)",
+        "answer": "RMS Titanic",
+        "points": 400
+      },
+      {
+        "id": "d52d4564-03a6-44a0-b079-8d8121097ce8",
+        "question": "Who was the famous queen of ancient Egypt? (Part 2)",
+        "answer": "Cleopatra",
+        "points": 400
+      },
+      {
+        "id": "34029332-68d4-4309-af2a-8d7fb3b3f0a8",
+        "question": "Where was the first atomic bomb dropped? (Part 2)",
+        "answer": "Hiroshima, Japan",
+        "points": 500
+      },
+      {
+        "id": "df093db0-43f2-4902-b49a-f8663ebef182",
+        "question": "Who was the leader of the Soviet Union during WWII? (Part 2)",
+        "answer": "Joseph Stalin",
+        "points": 100
+      }
+    ]
+  },
+  {
+    "id": "ef7ee12b-592b-499f-b022-ff5edf1f0e15",
+    "title": "🪐 Astronomy & The Universe",
+    "createdAt": "2026-06-23T05:36:19.648Z",
+    "questions": [
+      {
+        "id": "2dbb12f7-d916-489a-aa98-a9dfad82977a",
+        "question": "What is the largest planet in our solar system?",
+        "answer": "Jupiter",
+        "points": 500
+      },
+      {
+        "id": "e56d8d4e-318a-4c17-a001-d8bcbe33955d",
+        "question": "Which planet is known as the Red Planet?",
+        "answer": "Mars",
+        "points": 500
+      },
+      {
+        "id": "6bb57649-6508-4d57-82ac-2be79da71b75",
+        "question": "What is the name of our galaxy?",
+        "answer": "The Milky Way",
+        "points": 300
+      },
+      {
+        "id": "3cef34ff-0574-43ef-b50f-95891902958d",
+        "question": "Who was the first person to walk on the moon?",
+        "answer": "Neil Armstrong",
+        "points": 100
+      },
+      {
+        "id": "240e8624-7674-46e6-8f3a-56e576a6ee4c",
+        "question": "What is the closest star to Earth?",
+        "answer": "The Sun",
+        "points": 200
+      },
+      {
+        "id": "d75b662e-c958-43ee-92fe-421f963579be",
+        "question": "How many planets are in our solar system?",
+        "answer": "Eight",
+        "points": 300
+      },
+      {
+        "id": "093bead3-ad2a-420b-9ff0-0fabd374d88f",
+        "question": "What celestial body orbits the Earth?",
+        "answer": "The Moon",
+        "points": 500
+      },
+      {
+        "id": "a59dd2e7-dee9-41c5-98e8-491ce02189a4",
+        "question": "What force keeps the planets in orbit around the Sun?",
+        "answer": "Gravity",
+        "points": 100
+      },
+      {
+        "id": "641fed10-bc3b-41a5-b0f7-3ab743b03f32",
+        "question": "What is the hottest planet in our solar system?",
+        "answer": "Venus",
+        "points": 200
+      },
+      {
+        "id": "86b1de19-41f7-4b12-8c9d-80535e593fa2",
+        "question": "What are shooting stars actually made of?",
+        "answer": "Meteors burning up",
+        "points": 100
+      },
+      {
+        "id": "90e44fe3-4101-4d3c-857d-62e7c2b894aa",
+        "question": "What is the largest planet in our solar system? (Part 2)",
+        "answer": "Jupiter",
+        "points": 300
+      },
+      {
+        "id": "90196f07-dd5f-427f-b22c-be357ac92c63",
+        "question": "Which planet is known as the Red Planet? (Part 2)",
+        "answer": "Mars",
+        "points": 200
+      },
+      {
+        "id": "79ae4a79-73f5-4817-aaf7-75c38cfd3108",
+        "question": "What is the name of our galaxy? (Part 2)",
+        "answer": "The Milky Way",
+        "points": 100
+      },
+      {
+        "id": "1da79be4-d1fd-421e-a2c0-892f703ea14e",
+        "question": "Who was the first person to walk on the moon? (Part 2)",
+        "answer": "Neil Armstrong",
+        "points": 100
+      },
+      {
+        "id": "8eb1fd41-9154-4379-a933-1de4656c3ffe",
+        "question": "What is the closest star to Earth? (Part 2)",
+        "answer": "The Sun",
+        "points": 100
+      },
+      {
+        "id": "9ec382bc-e5d2-4ae4-b7a1-a48828eba148",
+        "question": "How many planets are in our solar system? (Part 2)",
+        "answer": "Eight",
+        "points": 400
+      },
+      {
+        "id": "4237bd41-10b9-4209-897d-c7c3663d6dec",
+        "question": "What celestial body orbits the Earth? (Part 2)",
+        "answer": "The Moon",
+        "points": 400
+      },
+      {
+        "id": "94335750-7d7b-4120-82c2-e1e291a5e2e6",
+        "question": "What force keeps the planets in orbit around the Sun? (Part 2)",
+        "answer": "Gravity",
+        "points": 300
+      },
+      {
+        "id": "130dc427-a5f2-4037-a69e-0819ff490665",
+        "question": "What is the hottest planet in our solar system? (Part 2)",
+        "answer": "Venus",
+        "points": 100
+      },
+      {
+        "id": "938d2336-b2a9-45f1-b39e-61d900d2e69e",
+        "question": "What are shooting stars actually made of? (Part 2)",
+        "answer": "Meteors burning up",
+        "points": 300
+      }
+    ]
+  },
+  {
+    "id": "86aeddbf-725a-4e59-a594-97c2da3b846b",
+    "title": "🎬 Movies & Entertainment",
+    "createdAt": "2026-06-23T05:19:39.648Z",
+    "questions": [
+      {
+        "id": "c6bfe794-bc3a-4bdc-ae93-2a636165d406",
+        "question": "Which movie features the song 'Let It Go'?",
+        "answer": "Frozen",
+        "points": 500
+      },
+      {
+        "id": "5bc6e2fa-8387-4ed7-89e4-48c4b2fb9b4c",
+        "question": "Who played Iron Man in the MCU?",
+        "answer": "Robert Downey Jr.",
+        "points": 200
+      },
+      {
+        "id": "8538c067-38db-48d1-9bac-013336d3445a",
+        "question": "What is the highest-grossing film of all time?",
+        "answer": "Avatar",
+        "points": 300
+      },
+      {
+        "id": "bd918d8a-ca33-4c75-aef0-93e026c146c7",
+        "question": "Who directed 'Jurassic Park'?",
+        "answer": "Steven Spielberg",
+        "points": 500
+      },
+      {
+        "id": "cec0304a-72f5-4b58-b119-e6c5a72f6f90",
+        "question": "Which actor voiced Woody in Toy Story?",
+        "answer": "Tom Hanks",
+        "points": 400
+      },
+      {
+        "id": "e9e7fc65-378c-4b1b-8838-ba50d52e4e97",
+        "question": "What fictional city does Batman protect?",
+        "answer": "Gotham City",
+        "points": 500
+      },
+      {
+        "id": "26b27ff8-cd13-40cb-a461-f3351a0a0bb7",
+        "question": "Which movie features a giant ape climbing the Empire State Building?",
+        "answer": "King Kong",
+        "points": 500
+      },
+      {
+        "id": "de7f361b-7278-42b7-8312-955bb66186de",
+        "question": "What is the name of the wizarding school in Harry Potter?",
+        "answer": "Hogwarts",
+        "points": 200
+      },
+      {
+        "id": "2cbcc9b5-b97e-4240-a58d-8305fbd04504",
+        "question": "Which movie series features 'The Force'?",
+        "answer": "Star Wars",
+        "points": 200
+      },
+      {
+        "id": "1f9c4d6e-a65d-403d-8f56-b3266da112e2",
+        "question": "Who played Jack in Titanic?",
+        "answer": "Leonardo DiCaprio",
+        "points": 200
+      },
+      {
+        "id": "6918f26f-9dbe-4d2f-b7eb-329df171467c",
+        "question": "Which movie features the song 'Let It Go'? (Part 2)",
+        "answer": "Frozen",
+        "points": 200
+      },
+      {
+        "id": "0e6c8031-8d71-4cfa-862a-7c541c50b8a9",
+        "question": "Who played Iron Man in the MCU? (Part 2)",
+        "answer": "Robert Downey Jr.",
+        "points": 100
+      },
+      {
+        "id": "6be7063d-bc81-4b52-a04a-9ce9154eb5d9",
+        "question": "What is the highest-grossing film of all time? (Part 2)",
+        "answer": "Avatar",
+        "points": 200
+      },
+      {
+        "id": "9862007d-ecdf-4fb1-9d32-183be52b2c59",
+        "question": "Who directed 'Jurassic Park'? (Part 2)",
+        "answer": "Steven Spielberg",
+        "points": 100
+      },
+      {
+        "id": "b5e24c02-62c6-463f-a626-42ca236b727e",
+        "question": "Which actor voiced Woody in Toy Story? (Part 2)",
+        "answer": "Tom Hanks",
+        "points": 500
+      },
+      {
+        "id": "ddaf8088-74cf-4f73-a873-471046e310a5",
+        "question": "What fictional city does Batman protect? (Part 2)",
+        "answer": "Gotham City",
+        "points": 100
+      },
+      {
+        "id": "9ac1def3-4109-4215-aea5-910e971404e5",
+        "question": "Which movie features a giant ape climbing the Empire State Building? (Part 2)",
+        "answer": "King Kong",
+        "points": 200
+      },
+      {
+        "id": "e924891a-0ba0-45ab-8458-05ee2fb31ce6",
+        "question": "What is the name of the wizarding school in Harry Potter? (Part 2)",
+        "answer": "Hogwarts",
+        "points": 300
+      },
+      {
+        "id": "324ddb4a-8988-4c4f-8802-ea7806b5d957",
+        "question": "Which movie series features 'The Force'? (Part 2)",
+        "answer": "Star Wars",
+        "points": 400
+      },
+      {
+        "id": "7bffc1cf-d1ab-4399-92cb-1a5cb1e5bd7d",
+        "question": "Who played Jack in Titanic? (Part 2)",
+        "answer": "Leonardo DiCaprio",
+        "points": 200
+      }
+    ]
+  },
+  {
+    "id": "aedd7c84-4c45-47bb-a95c-e1bb8c8ea229",
+    "title": "🧮 Math & Logic Masters",
+    "createdAt": "2026-06-23T05:02:59.648Z",
+    "questions": [
+      {
+        "id": "aeee9c26-4d4a-4e3e-94d6-8ab4e806ce65",
+        "question": "What is 15 * 12?",
+        "answer": "180",
+        "points": 400
+      },
+      {
+        "id": "be64a42c-94d9-466b-9dc8-fa5dc48388cb",
+        "question": "What is the square root of 144?",
+        "answer": "12",
+        "points": 100
+      },
+      {
+        "id": "4c0e9acb-c636-4637-9b49-f12bce0b7625",
+        "question": "How many degrees are in a triangle?",
+        "answer": "180 degrees",
+        "points": 100
+      },
+      {
+        "id": "0fd84076-db7d-4ac5-9410-9529c1c50305",
+        "question": "What is the next prime number after 7?",
+        "answer": "11",
+        "points": 400
+      },
+      {
+        "id": "b2d8276b-b6b1-49c9-a7f4-05df3ccb6419",
+        "question": "What is 5 cubed?",
+        "answer": "125",
+        "points": 200
+      },
+      {
+        "id": "21410424-2ab9-40a5-98aa-cd0c6a1f7523",
+        "question": "What do you call a polygon with 5 sides?",
+        "answer": "Pentagon",
+        "points": 500
+      },
+      {
+        "id": "3dabc6b7-14d7-4057-a68a-96df3bd68353",
+        "question": "If 3x = 21, what is x?",
+        "answer": "7",
+        "points": 500
+      },
+      {
+        "id": "e06b7b9d-c99d-4077-bf3d-95714ff891df",
+        "question": "What is the value of Pi to 2 decimal places?",
+        "answer": "3.14",
+        "points": 500
+      },
+      {
+        "id": "ed9e879d-3bdd-432c-ab7c-5f58e66f5a33",
+        "question": "How many sides does a decagon have?",
+        "answer": "10",
+        "points": 500
+      },
+      {
+        "id": "fc6300f3-498c-4e02-96f4-68312d8b3e52",
+        "question": "What is 20% of 250?",
+        "answer": "50",
+        "points": 300
+      },
+      {
+        "id": "c9595873-71d1-4f07-bced-05e741b1a966",
+        "question": "What is 15 * 12? (Part 2)",
+        "answer": "180",
+        "points": 500
+      },
+      {
+        "id": "6230457c-0235-4716-9bb1-437f8b662c6b",
+        "question": "What is the square root of 144? (Part 2)",
+        "answer": "12",
+        "points": 200
+      },
+      {
+        "id": "9068cfbe-363f-4cb2-ab5a-4bff72428e18",
+        "question": "How many degrees are in a triangle? (Part 2)",
+        "answer": "180 degrees",
+        "points": 500
+      },
+      {
+        "id": "7a62ebca-bd42-4366-b10f-a9de25e00b93",
+        "question": "What is the next prime number after 7? (Part 2)",
+        "answer": "11",
+        "points": 500
+      },
+      {
+        "id": "4b42e771-afbf-4f1a-bc22-e71cfc1e29bf",
+        "question": "What is 5 cubed? (Part 2)",
+        "answer": "125",
+        "points": 300
+      },
+      {
+        "id": "8517a443-3537-4791-8c0a-8dc9dd195299",
+        "question": "What do you call a polygon with 5 sides? (Part 2)",
+        "answer": "Pentagon",
+        "points": 100
+      },
+      {
+        "id": "ac7bba25-3df9-4f2b-a0e0-73d98f33760d",
+        "question": "If 3x = 21, what is x? (Part 2)",
+        "answer": "7",
+        "points": 200
+      },
+      {
+        "id": "a6b750ea-bc27-4b71-b5a5-0d29ac56bcc5",
+        "question": "What is the value of Pi to 2 decimal places? (Part 2)",
+        "answer": "3.14",
+        "points": 100
+      },
+      {
+        "id": "80178475-8320-4cf5-b3a4-74dfb5b66363",
+        "question": "How many sides does a decagon have? (Part 2)",
+        "answer": "10",
+        "points": 300
+      },
+      {
+        "id": "5f9b02de-a71d-4d39-b954-ef5602f5f2f5",
+        "question": "What is 20% of 250? (Part 2)",
+        "answer": "50",
+        "points": 200
+      }
+    ]
+  },
+  {
+    "id": "8d106ecf-0ab4-4250-8327-fceb6974980e",
+    "title": "🚗 Cars & Auto Brands",
+    "createdAt": "2026-06-23T04:46:19.648Z",
+    "questions": [
+      {
+        "id": "2f6c8d08-cf5e-4723-8463-4582564918a1",
+        "question": "What brand has a logo with four interlocking rings?",
+        "answer": "Audi",
+        "points": 500
+      },
+      {
+        "id": "b1a53fbe-07a7-45a0-a0ca-461de6039089",
+        "question": "Which company produces the Mustang?",
+        "answer": "Ford",
+        "points": 200
+      },
+      {
+        "id": "1b06cc66-c5f9-4669-a603-47f3053c8419",
+        "question": "What Italian brand has a prancing horse logo?",
+        "answer": "Ferrari",
+        "points": 400
+      },
+      {
+        "id": "63078c7a-07f9-44e8-891e-aaefbec83f68",
+        "question": "Which company created the Model T?",
+        "answer": "Ford",
+        "points": 300
+      },
+      {
+        "id": "3e7c37d6-daa2-489b-a636-ce8893b270bd",
+        "question": "What is the luxury division of Toyota?",
+        "answer": "Lexus",
+        "points": 500
+      },
+      {
+        "id": "62259461-afe1-4261-8579-642c2837a1cc",
+        "question": "Which electric car company is run by Elon Musk?",
+        "answer": "Tesla",
+        "points": 300
+      },
+      {
+        "id": "4c0b468c-72c3-40aa-bfcd-e6551189bb00",
+        "question": "Where is BMW headquartered?",
+        "answer": "Munich, Germany",
+        "points": 500
+      },
+      {
+        "id": "86223a2b-9e83-4af0-bd94-e829b2f3d9b7",
+        "question": "Which brand produces the 'Civic'?",
+        "answer": "Honda",
+        "points": 200
+      },
+      {
+        "id": "1bb51c1f-34cf-41cc-8de4-d9135e564b09",
+        "question": "What does 'VW' stand for?",
+        "answer": "Volkswagen",
+        "points": 400
+      },
+      {
+        "id": "1cd8e005-6d8c-47b1-a68b-5da0b01d2fd4",
+        "question": "Which brand's slogan is 'The Ultimate Driving Machine'?",
+        "answer": "BMW",
+        "points": 400
+      },
+      {
+        "id": "560f8378-e251-4d84-b882-7ee6fff4e3b2",
+        "question": "What brand has a logo with four interlocking rings? (Part 2)",
+        "answer": "Audi",
+        "points": 300
+      },
+      {
+        "id": "3c9112e6-c660-4feb-964d-d3445c465ce8",
+        "question": "Which company produces the Mustang? (Part 2)",
+        "answer": "Ford",
+        "points": 400
+      },
+      {
+        "id": "71dbdc3a-a8b1-40be-93ff-bb24e5eba2a7",
+        "question": "What Italian brand has a prancing horse logo? (Part 2)",
+        "answer": "Ferrari",
+        "points": 300
+      },
+      {
+        "id": "b6f8b2ce-c690-4095-8251-9779f01698d6",
+        "question": "Which company created the Model T? (Part 2)",
+        "answer": "Ford",
+        "points": 300
+      },
+      {
+        "id": "e2ca7496-084c-4c16-9c9c-c3d4eba63f2a",
+        "question": "What is the luxury division of Toyota? (Part 2)",
+        "answer": "Lexus",
+        "points": 100
+      },
+      {
+        "id": "d8e4c2e7-9010-4022-bf79-1118f275d285",
+        "question": "Which electric car company is run by Elon Musk? (Part 2)",
+        "answer": "Tesla",
+        "points": 100
+      },
+      {
+        "id": "ac13dda5-ba3b-40e4-a77e-4e261e412b61",
+        "question": "Where is BMW headquartered? (Part 2)",
+        "answer": "Munich, Germany",
+        "points": 100
+      },
+      {
+        "id": "81df31ae-c2f7-40e8-8fc2-16af60bf0d0f",
+        "question": "Which brand produces the 'Civic'? (Part 2)",
+        "answer": "Honda",
+        "points": 400
+      },
+      {
+        "id": "2100b717-9c5a-422b-95aa-196c6b974655",
+        "question": "What does 'VW' stand for? (Part 2)",
+        "answer": "Volkswagen",
+        "points": 100
+      },
+      {
+        "id": "593ebe35-ad3b-4d23-b742-20d7c8b07805",
+        "question": "Which brand's slogan is 'The Ultimate Driving Machine'? (Part 2)",
+        "answer": "BMW",
+        "points": 200
+      }
+    ]
+  },
+  {
+    "id": "4ac2deef-6c76-4767-b474-9226a9b4ab63",
+    "title": "🎵 Music & Pop Stars",
+    "createdAt": "2026-06-23T04:29:39.648Z",
+    "questions": [
+      {
+        "id": "7e7e8987-7c9f-4d8a-9dc0-36d8ae7ae944",
+        "question": "Who is known as the King of Pop?",
+        "answer": "Michael Jackson",
+        "points": 400
+      },
+      {
+        "id": "04868bb3-6210-450d-834b-e7b4aa831537",
+        "question": "Which band sang 'Bohemian Rhapsody'?",
+        "answer": "Queen",
+        "points": 100
+      },
+      {
+        "id": "0e0eb272-8a0e-41f4-a4de-41af3908d6ec",
+        "question": "Who holds the record for the most Grammy Awards?",
+        "answer": "Beyoncé",
+        "points": 400
+      },
+      {
+        "id": "1b4e2619-3c2b-4979-b554-d974c8e22d00",
+        "question": "Which instrument has black and white keys?",
+        "answer": "Piano",
+        "points": 400
+      },
+      {
+        "id": "4eafbed7-1220-477c-a68b-1f593207570d",
+        "question": "Who sings the hit song 'Blinding Lights'?",
+        "answer": "The Weeknd",
+        "points": 400
+      },
+      {
+        "id": "11ffda9e-9c19-471c-b1a4-bd21c778bf9e",
+        "question": "What is a group of four musicians called?",
+        "answer": "A Quartet",
+        "points": 400
+      },
+      {
+        "id": "7b63f987-5709-4505-8420-7efdc765728f",
+        "question": "Which pop star's fans are called 'Swifties'?",
+        "answer": "Taylor Swift",
+        "points": 500
+      },
+      {
+        "id": "b83bf433-ae32-406a-bad4-869be176c1aa",
+        "question": "Who is known as the King of Rock and Roll?",
+        "answer": "Elvis Presley",
+        "points": 100
+      },
+      {
+        "id": "bac13927-d469-4ab3-8bdf-1db74acbd853",
+        "question": "What city is the birthplace of Jazz?",
+        "answer": "New Orleans",
+        "points": 300
+      },
+      {
+        "id": "ff47d67c-7d32-49fb-aaa2-5d66706e06c6",
+        "question": "How many strings does a standard guitar have?",
+        "answer": "Six",
+        "points": 500
+      },
+      {
+        "id": "3fc014a5-4939-4300-9375-f1d8f420fc94",
+        "question": "Who is known as the King of Pop? (Part 2)",
+        "answer": "Michael Jackson",
+        "points": 300
+      },
+      {
+        "id": "464c72e2-e972-4c2e-9652-8ab4106cbff5",
+        "question": "Which band sang 'Bohemian Rhapsody'? (Part 2)",
+        "answer": "Queen",
+        "points": 100
+      },
+      {
+        "id": "044b867f-4127-4537-a582-31e8f7c81b30",
+        "question": "Who holds the record for the most Grammy Awards? (Part 2)",
+        "answer": "Beyoncé",
+        "points": 500
+      },
+      {
+        "id": "ca9303c9-dc61-4107-b4b5-996dc97accdd",
+        "question": "Which instrument has black and white keys? (Part 2)",
+        "answer": "Piano",
+        "points": 500
+      },
+      {
+        "id": "2f6546d9-2c57-4be9-a817-d333fc62056a",
+        "question": "Who sings the hit song 'Blinding Lights'? (Part 2)",
+        "answer": "The Weeknd",
+        "points": 100
+      },
+      {
+        "id": "5d2dc8f3-86da-400d-a8f1-771d0bdd871a",
+        "question": "What is a group of four musicians called? (Part 2)",
+        "answer": "A Quartet",
+        "points": 300
+      },
+      {
+        "id": "a93872ea-6ec9-4e26-9765-50ff7003bc22",
+        "question": "Which pop star's fans are called 'Swifties'? (Part 2)",
+        "answer": "Taylor Swift",
+        "points": 400
+      },
+      {
+        "id": "2edafabd-673c-4878-aa0e-7fe08a38effd",
+        "question": "Who is known as the King of Rock and Roll? (Part 2)",
+        "answer": "Elvis Presley",
+        "points": 200
+      },
+      {
+        "id": "247f36b7-b731-4b4a-b9c2-85e5aa429895",
+        "question": "What city is the birthplace of Jazz? (Part 2)",
+        "answer": "New Orleans",
+        "points": 100
+      },
+      {
+        "id": "5ec92851-16b4-45cd-83bf-9b0d99b71623",
+        "question": "How many strings does a standard guitar have? (Part 2)",
+        "answer": "Six",
+        "points": 100
+      }
+    ]
+  },
+  {
+    "id": "dc29d031-47df-4835-9636-013c65abd73b",
+    "title": "🏆 Sports Trivia",
+    "createdAt": "2026-06-23T04:12:59.648Z",
+    "questions": [
+      {
+        "id": "a7f8fb08-a80f-4eb5-8d51-5ed2427be0fd",
+        "question": "In what sport do you compete for the Stanley Cup?",
+        "answer": "Ice Hockey",
+        "points": 100
+      },
+      {
+        "id": "3ca2e6c2-d92d-4a24-8227-e169b294346f",
+        "question": "How many players are on a standard soccer team on the field?",
+        "answer": "11",
+        "points": 500
+      },
+      {
+        "id": "c021ae87-66f9-4a23-8928-d80a691b5628",
+        "question": "What country invented basketball?",
+        "answer": "USA (or Canada, James Naismith)",
+        "points": 300
+      },
+      {
+        "id": "0630160d-cc2a-43a7-a1c8-1c0fa84a29f5",
+        "question": "In tennis, what comes after 'deuce'?",
+        "answer": "Advantage",
+        "points": 400
+      },
+      {
+        "id": "b383528e-46de-407e-9123-efc52287cad1",
+        "question": "How long is a marathon?",
+        "answer": "26.2 miles (42.195 km)",
+        "points": 200
+      },
+      {
+        "id": "f4e9bbf6-d42a-4c88-9fb3-c6ca0e20874b",
+        "question": "What sport features a 'touchdown'?",
+        "answer": "American Football",
+        "points": 300
+      },
+      {
+        "id": "8931cdbd-6c03-4bc8-97c4-bd52c1e82130",
+        "question": "Who has won the most Olympic gold medals?",
+        "answer": "Michael Phelps",
+        "points": 200
+      },
+      {
+        "id": "622884ed-ebaa-412b-8257-89ec9fdd5d6a",
+        "question": "In bowling, what is it called when you knock down all pins on the first roll?",
+        "answer": "Strike",
+        "points": 300
+      },
+      {
+        "id": "d6fc06ea-4359-4c29-a7fc-9726dc6a04e8",
+        "question": "What color card signifies expulsion in soccer?",
+        "answer": "Red Card",
+        "points": 300
+      },
+      {
+        "id": "4bee834a-db23-407e-9f51-054ead560a72",
+        "question": "Which country has won the most FIFA World Cups?",
+        "answer": "Brazil",
+        "points": 200
+      },
+      {
+        "id": "5acd651d-f215-4c70-9c6c-e034fe1035fc",
+        "question": "In what sport do you compete for the Stanley Cup? (Part 2)",
+        "answer": "Ice Hockey",
+        "points": 200
+      },
+      {
+        "id": "0ea8436f-6cd6-411c-9994-a50d740be883",
+        "question": "How many players are on a standard soccer team on the field? (Part 2)",
+        "answer": "11",
+        "points": 200
+      },
+      {
+        "id": "a5fc1338-e52e-4cfa-b420-5744da420705",
+        "question": "What country invented basketball? (Part 2)",
+        "answer": "USA (or Canada, James Naismith)",
+        "points": 200
+      },
+      {
+        "id": "75e4a9c0-6fc4-44fd-a128-79fd0bab7496",
+        "question": "In tennis, what comes after 'deuce'? (Part 2)",
+        "answer": "Advantage",
+        "points": 300
+      },
+      {
+        "id": "efb88880-ecba-4ef4-b7c2-af7caa66b4b6",
+        "question": "How long is a marathon? (Part 2)",
+        "answer": "26.2 miles (42.195 km)",
+        "points": 400
+      },
+      {
+        "id": "a7909a52-6859-4fd4-9af5-a18b3babbc38",
+        "question": "What sport features a 'touchdown'? (Part 2)",
+        "answer": "American Football",
+        "points": 200
+      },
+      {
+        "id": "5060e7fa-1613-4824-ba38-c8ade9967580",
+        "question": "Who has won the most Olympic gold medals? (Part 2)",
+        "answer": "Michael Phelps",
+        "points": 200
+      },
+      {
+        "id": "64ba15a3-dd2c-44a6-8a47-8ac2592ef8f8",
+        "question": "In bowling, what is it called when you knock down all pins on the first roll? (Part 2)",
+        "answer": "Strike",
+        "points": 400
+      },
+      {
+        "id": "e8c72b8a-22a3-4c56-a56d-3c594a38fc5d",
+        "question": "What color card signifies expulsion in soccer? (Part 2)",
+        "answer": "Red Card",
+        "points": 500
+      },
+      {
+        "id": "fb23b9b6-d2b3-438f-85e0-db9a663b4e76",
+        "question": "Which country has won the most FIFA World Cups? (Part 2)",
+        "answer": "Brazil",
+        "points": 200
+      }
+    ]
+  },
+  {
+    "id": "c5231b8f-8828-486d-af2c-083802d97ab3",
+    "title": "🧪 Elements of Chemistry",
+    "createdAt": "2026-06-23T03:56:19.649Z",
+    "questions": [
+      {
+        "id": "3007c4eb-65c8-4787-be70-7a4e1ba44117",
+        "question": "What is the lightest element?",
+        "answer": "Hydrogen",
+        "points": 200
+      },
+      {
+        "id": "c5b19e2a-31a9-4390-9d22-de4e65bed755",
+        "question": "What is the chemical symbol for Gold?",
+        "answer": "Au",
+        "points": 500
+      },
+      {
+        "id": "b78b4125-9989-45f8-a7c7-d9c247c9bcc5",
+        "question": "What gas makes up most of the Earth's atmosphere?",
+        "answer": "Nitrogen (78%)",
+        "points": 300
+      },
+      {
+        "id": "fc90b6ec-fcad-4d26-8f07-31049e70497b",
+        "question": "What element has the symbol 'O'?",
+        "answer": "Oxygen",
+        "points": 300
+      },
+      {
+        "id": "81a6f936-79a5-48cd-8001-3d3c7f66e72d",
+        "question": "At what temperature does water boil (in Celsius)?",
+        "answer": "100°C",
+        "points": 400
+      },
+      {
+        "id": "f52bddf5-c250-4d86-bbe8-1931f16e0fba",
+        "question": "What type of bond involves sharing electrons?",
+        "answer": "Covalent Bond",
+        "points": 200
+      },
+      {
+        "id": "25e4e644-40d9-4b2b-be67-79942148feb8",
+        "question": "What is the pH level of pure water?",
+        "answer": "7 (Neutral)",
+        "points": 200
+      },
+      {
+        "id": "3ed7aec5-61a6-4d8c-a8cc-caad6d98fdc4",
+        "question": "What element is a diamond made of?",
+        "answer": "Carbon",
+        "points": 500
+      },
+      {
+        "id": "04ddd184-9083-4218-a775-e23ca845d49f",
+        "question": "What is the chemical symbol for Silver?",
+        "answer": "Ag",
+        "points": 400
+      },
+      {
+        "id": "4ee61b2b-d0f2-47c3-a0d1-c20fcfa0a7ce",
+        "question": "Which metal is liquid at room temperature?",
+        "answer": "Mercury",
+        "points": 500
+      },
+      {
+        "id": "c8413f76-4f2e-4948-b490-1c66ba6a37b9",
+        "question": "What is the lightest element? (Part 2)",
+        "answer": "Hydrogen",
+        "points": 100
+      },
+      {
+        "id": "dc733c8b-e6a6-4a0a-bc28-8da823116a8d",
+        "question": "What is the chemical symbol for Gold? (Part 2)",
+        "answer": "Au",
+        "points": 200
+      },
+      {
+        "id": "2350479d-f2ee-4c09-a541-aa05100e59d7",
+        "question": "What gas makes up most of the Earth's atmosphere? (Part 2)",
+        "answer": "Nitrogen (78%)",
+        "points": 500
+      },
+      {
+        "id": "1d42c4da-db26-4323-840a-10f58c3d6046",
+        "question": "What element has the symbol 'O'? (Part 2)",
+        "answer": "Oxygen",
+        "points": 100
+      },
+      {
+        "id": "704ba2d4-2bc9-48a4-a932-3852ede93f12",
+        "question": "At what temperature does water boil (in Celsius)? (Part 2)",
+        "answer": "100°C",
+        "points": 100
+      },
+      {
+        "id": "2f3be692-b5ce-464c-bbc1-16cc74d60a62",
+        "question": "What type of bond involves sharing electrons? (Part 2)",
+        "answer": "Covalent Bond",
+        "points": 100
+      },
+      {
+        "id": "ab6b59a9-c9c1-4be6-92d4-0a34aa3f0ffb",
+        "question": "What is the pH level of pure water? (Part 2)",
+        "answer": "7 (Neutral)",
+        "points": 400
+      },
+      {
+        "id": "9df0e6bb-75df-4ca0-b5d2-a0ef9ed7b3b9",
+        "question": "What element is a diamond made of? (Part 2)",
+        "answer": "Carbon",
+        "points": 400
+      },
+      {
+        "id": "736d9748-e5b1-428a-ac27-589f353611e2",
+        "question": "What is the chemical symbol for Silver? (Part 2)",
+        "answer": "Ag",
+        "points": 300
+      },
+      {
+        "id": "e09dfb50-0923-4ee6-b47a-d0ddc941e3fa",
+        "question": "Which metal is liquid at room temperature? (Part 2)",
+        "answer": "Mercury",
+        "points": 400
+      }
+    ]
+  },
+  {
+    "id": "7d223c91-9575-4341-a8ac-e0799a69f4fe",
+    "title": "📖 Literature & Books",
+    "createdAt": "2026-06-23T03:39:39.649Z",
+    "questions": [
+      {
+        "id": "20f16194-0ef8-4192-8e3c-ccd881bb9723",
+        "question": "Who wrote 'Romeo and Juliet'?",
+        "answer": "William Shakespeare",
+        "points": 200
+      },
+      {
+        "id": "d3be1d04-1823-45f6-a4bb-3d7de92cd448",
+        "question": "What is the best-selling book of all time?",
+        "answer": "The Bible",
+        "points": 400
+      },
+      {
+        "id": "c8495201-ad92-4838-b943-4e55a9271fb4",
+        "question": "Who wrote the 'Harry Potter' series?",
+        "answer": "J.K. Rowling",
+        "points": 400
+      },
+      {
+        "id": "fe5a391a-45c0-48a8-9186-bece6c85e6cc",
+        "question": "What is the pen name of Samuel Langhorne Clemens?",
+        "answer": "Mark Twain",
+        "points": 500
+      },
+      {
+        "id": "3de923ad-d6c2-482c-b158-09061b284402",
+        "question": "Who wrote '1984'?",
+        "answer": "George Orwell",
+        "points": 400
+      },
+      {
+        "id": "3500c653-41b1-4363-8d56-6b258511e576",
+        "question": "In 'The Lord of the Rings', who is the ring-bearer?",
+        "answer": "Frodo Baggins",
+        "points": 100
+      },
+      {
+        "id": "348ea8a9-35ff-4a97-8c3a-f0c922477e64",
+        "question": "Who is the author of 'The Great Gatsby'?",
+        "answer": "F. Scott Fitzgerald",
+        "points": 300
+      },
+      {
+        "id": "775ab16e-1bd2-487b-a708-c2d8fe04c7c1",
+        "question": "What creature is 'Moby Dick'?",
+        "answer": "A White Whale",
+        "points": 200
+      },
+      {
+        "id": "55b76751-f7dd-4875-b99c-82f3d3aa9e04",
+        "question": "What detective lives at 221B Baker Street?",
+        "answer": "Sherlock Holmes",
+        "points": 200
+      },
+      {
+        "id": "ef25aada-9a23-4e26-9942-a2bbcb11e746",
+        "question": "Who wrote 'Pride and Prejudice'?",
+        "answer": "Jane Austen",
+        "points": 300
+      },
+      {
+        "id": "e4d91cf8-850c-40fc-af86-cd7fd1f7bfb0",
+        "question": "Who wrote 'Romeo and Juliet'? (Part 2)",
+        "answer": "William Shakespeare",
+        "points": 300
+      },
+      {
+        "id": "2cc69d7e-836d-43a3-9a72-aaaf668486cc",
+        "question": "What is the best-selling book of all time? (Part 2)",
+        "answer": "The Bible",
+        "points": 500
+      },
+      {
+        "id": "d7fa5110-98e0-4bfb-93c0-79e9c68f06e2",
+        "question": "Who wrote the 'Harry Potter' series? (Part 2)",
+        "answer": "J.K. Rowling",
+        "points": 300
+      },
+      {
+        "id": "96a6a8a5-6019-4b64-b603-aa767acabf1b",
+        "question": "What is the pen name of Samuel Langhorne Clemens? (Part 2)",
+        "answer": "Mark Twain",
+        "points": 100
+      },
+      {
+        "id": "7d392831-e140-4605-9ee9-03a169e66a3b",
+        "question": "Who wrote '1984'? (Part 2)",
+        "answer": "George Orwell",
+        "points": 400
+      },
+      {
+        "id": "90e97112-e582-40ff-83cf-ee356edbaad5",
+        "question": "In 'The Lord of the Rings', who is the ring-bearer? (Part 2)",
+        "answer": "Frodo Baggins",
+        "points": 400
+      },
+      {
+        "id": "430af9c4-ffe7-43d4-971a-1b555f90707a",
+        "question": "Who is the author of 'The Great Gatsby'? (Part 2)",
+        "answer": "F. Scott Fitzgerald",
+        "points": 400
+      },
+      {
+        "id": "a392c851-73bf-4494-9f04-d5e07f7049a6",
+        "question": "What creature is 'Moby Dick'? (Part 2)",
+        "answer": "A White Whale",
+        "points": 200
+      },
+      {
+        "id": "888cf89f-a2b5-417f-88f2-324b7c2e0342",
+        "question": "What detective lives at 221B Baker Street? (Part 2)",
+        "answer": "Sherlock Holmes",
+        "points": 200
+      },
+      {
+        "id": "379564cb-64d6-4e21-8f2e-e3cd2f67ba2e",
+        "question": "Who wrote 'Pride and Prejudice'? (Part 2)",
+        "answer": "Jane Austen",
+        "points": 400
+      }
+    ]
+  },
+  {
+    "id": "a4a7e098-ec0d-4e8d-8ef8-2ea379610b63",
+    "title": "🎨 Art & Architecture",
+    "createdAt": "2026-06-23T03:22:59.649Z",
+    "questions": [
+      {
+        "id": "8fecc9f0-6d30-4286-8f98-5a7bec2bc02b",
+        "question": "Where is the Eiffel Tower located?",
+        "answer": "Paris, France",
+        "points": 100
+      },
+      {
+        "id": "738a02c5-e3a4-46b5-aa9f-2b4bc1365615",
+        "question": "Who painted 'The Starry Night'?",
+        "answer": "Vincent van Gogh",
+        "points": 100
+      },
+      {
+        "id": "d7fafe02-f93a-407c-99e3-8ab14a82b7e4",
+        "question": "Where is the Colosseum located?",
+        "answer": "Rome, Italy",
+        "points": 500
+      },
+      {
+        "id": "a900ed9f-4524-47fb-a326-da011c0f3a90",
+        "question": "Who sculpted 'David'?",
+        "answer": "Michelangelo",
+        "points": 400
+      },
+      {
+        "id": "a0a3ca61-4b70-48ae-8170-3c0186a4ce54",
+        "question": "What architectural style features flying buttresses?",
+        "answer": "Gothic",
+        "points": 200
+      },
+      {
+        "id": "d184439d-4cb7-4519-a3d5-8a5b510555d4",
+        "question": "Where is the Taj Mahal located?",
+        "answer": "Agra, India",
+        "points": 100
+      },
+      {
+        "id": "44f3215a-5a16-43e1-b6e4-862cf3b69c09",
+        "question": "Who painted the ceiling of the Sistine Chapel?",
+        "answer": "Michelangelo",
+        "points": 500
+      },
+      {
+        "id": "d98520dd-c206-48e3-893d-50c716639a97",
+        "question": "What famous clock tower is in London?",
+        "answer": "Big Ben",
+        "points": 200
+      },
+      {
+        "id": "620e01b5-7143-4acf-a409-950e5f23fe57",
+        "question": "What museum houses the Mona Lisa?",
+        "answer": "The Louvre",
+        "points": 300
+      },
+      {
+        "id": "f268e136-15d6-4b24-b240-3a18c60136e3",
+        "question": "What is the Japanese art of paper folding called?",
+        "answer": "Origami",
+        "points": 400
+      },
+      {
+        "id": "9fd42509-7d99-41b3-8c28-d1f291a74c59",
+        "question": "Where is the Eiffel Tower located? (Part 2)",
+        "answer": "Paris, France",
+        "points": 100
+      },
+      {
+        "id": "03508ecf-3466-4b73-acab-1c367651c2e3",
+        "question": "Who painted 'The Starry Night'? (Part 2)",
+        "answer": "Vincent van Gogh",
+        "points": 400
+      },
+      {
+        "id": "7d8090a4-4c3c-4b53-8952-391646611496",
+        "question": "Where is the Colosseum located? (Part 2)",
+        "answer": "Rome, Italy",
+        "points": 300
+      },
+      {
+        "id": "0d1304d0-4b61-4d70-9196-bca5c5b8ab8f",
+        "question": "Who sculpted 'David'? (Part 2)",
+        "answer": "Michelangelo",
+        "points": 500
+      },
+      {
+        "id": "648c21ac-5fc1-4f97-a7ba-7feb4e0ff952",
+        "question": "What architectural style features flying buttresses? (Part 2)",
+        "answer": "Gothic",
+        "points": 300
+      },
+      {
+        "id": "43efe358-bc74-4f27-b752-e7a094ae5e79",
+        "question": "Where is the Taj Mahal located? (Part 2)",
+        "answer": "Agra, India",
+        "points": 200
+      },
+      {
+        "id": "79f00abd-381b-485f-847b-90cb53f1aa56",
+        "question": "Who painted the ceiling of the Sistine Chapel? (Part 2)",
+        "answer": "Michelangelo",
+        "points": 100
+      },
+      {
+        "id": "5e144a5e-1629-4d32-8c1a-129a28753975",
+        "question": "What famous clock tower is in London? (Part 2)",
+        "answer": "Big Ben",
+        "points": 500
+      },
+      {
+        "id": "79386ff7-480d-4a6e-b981-83ba9634231c",
+        "question": "What museum houses the Mona Lisa? (Part 2)",
+        "answer": "The Louvre",
+        "points": 500
+      },
+      {
+        "id": "b70f141a-775c-4486-a9c8-3c3880301fc9",
+        "question": "What is the Japanese art of paper folding called? (Part 2)",
+        "answer": "Origami",
+        "points": 100
+      }
+    ]
+  },
+  {
+    "id": "bb1fecbd-5513-4603-8372-a99a388119cc",
+    "title": "🍔 Food & Culinary",
+    "createdAt": "2026-06-23T03:06:19.649Z",
+    "questions": [
+      {
+        "id": "b0799f34-9779-4d9b-a91d-d523e041d810",
+        "question": "What is the main ingredient in guacamole?",
+        "answer": "Avocado",
+        "points": 400
+      },
+      {
+        "id": "6edfd941-d1bf-4e8e-adfe-779329bf760e",
+        "question": "Which country is the origin of pizza?",
+        "answer": "Italy",
+        "points": 200
+      },
+      {
+        "id": "e31ca9fb-7d2e-4109-ab34-8a4b30fbaed6",
+        "question": "What type of food is a 'Granny Smith'?",
+        "answer": "Apple",
+        "points": 500
+      },
+      {
+        "id": "8d12ff0e-9817-4afd-9e65-34b55ca87dce",
+        "question": "Sushi traditionally comes from which country?",
+        "answer": "Japan",
+        "points": 300
+      },
+      {
+        "id": "59f0c183-54da-47e5-a702-c1ed8cd29614",
+        "question": "What is the most consumed beverage in the world after water?",
+        "answer": "Tea",
+        "points": 100
+      },
+      {
+        "id": "621b8e6e-7555-42f3-8bf4-b1d78a0f74de",
+        "question": "What spicy paste is served with sushi?",
+        "answer": "Wasabi",
+        "points": 400
+      },
+      {
+        "id": "5a50716e-a998-415d-a4d6-e2120ad13ec7",
+        "question": "Which nut is used to make marzipan?",
+        "answer": "Almond",
+        "points": 100
+      },
+      {
+        "id": "4bd24d95-d943-4a37-87a0-8ffdc6ae68e7",
+        "question": "What is the main ingredient in hummus?",
+        "answer": "Chickpeas",
+        "points": 500
+      },
+      {
+        "id": "4cb950f6-ecf4-49d3-afde-37d3cc47f334",
+        "question": "What meat is used in a traditional Shepherd's Pie?",
+        "answer": "Lamb",
+        "points": 100
+      },
+      {
+        "id": "ee8644b8-878c-4783-8667-73554f0a23b7",
+        "question": "What gives saffron its unique yellow color?",
+        "answer": "Crocus flower stigmas",
+        "points": 300
+      },
+      {
+        "id": "8e978775-c62e-4109-92ef-aff12277bf4d",
+        "question": "What is the main ingredient in guacamole? (Part 2)",
+        "answer": "Avocado",
+        "points": 100
+      },
+      {
+        "id": "3571db67-cfd5-46a2-bcd3-ea0b15a2db3e",
+        "question": "Which country is the origin of pizza? (Part 2)",
+        "answer": "Italy",
+        "points": 500
+      },
+      {
+        "id": "a06083c2-094c-4e23-a7ec-c28f8f0848c0",
+        "question": "What type of food is a 'Granny Smith'? (Part 2)",
+        "answer": "Apple",
+        "points": 500
+      },
+      {
+        "id": "0abd0877-2ab1-41e2-81e2-469c91ce251d",
+        "question": "Sushi traditionally comes from which country? (Part 2)",
+        "answer": "Japan",
+        "points": 200
+      },
+      {
+        "id": "0064c42e-b708-4507-82c1-efb53a4d0490",
+        "question": "What is the most consumed beverage in the world after water? (Part 2)",
+        "answer": "Tea",
+        "points": 200
+      },
+      {
+        "id": "e104f75c-4011-4787-bf92-37961c6b79d2",
+        "question": "What spicy paste is served with sushi? (Part 2)",
+        "answer": "Wasabi",
+        "points": 300
+      },
+      {
+        "id": "3e56c415-7316-4831-8057-d16f89bb3230",
+        "question": "Which nut is used to make marzipan? (Part 2)",
+        "answer": "Almond",
+        "points": 500
+      },
+      {
+        "id": "d3cd5942-4ffe-4035-b6b6-de6f08c8b26d",
+        "question": "What is the main ingredient in hummus? (Part 2)",
+        "answer": "Chickpeas",
+        "points": 200
+      },
+      {
+        "id": "fe57946c-07d7-4f53-a2c4-b51f4e2000e3",
+        "question": "What meat is used in a traditional Shepherd's Pie? (Part 2)",
+        "answer": "Lamb",
+        "points": 300
+      },
+      {
+        "id": "957306c6-a126-4f01-a05a-1c913be8bfaf",
+        "question": "What gives saffron its unique yellow color? (Part 2)",
+        "answer": "Crocus flower stigmas",
+        "points": 100
+      }
+    ]
+  },
+  {
+    "id": "c4ca0f0a-9142-4750-b90c-610ee22497d9",
+    "title": "🕹️ Gaming & Esports",
+    "createdAt": "2026-06-23T02:49:39.649Z",
+    "questions": [
+      {
+        "id": "66a53d73-d0b3-49f4-bb38-c82b31bda12f",
+        "question": "What is the best-selling video game of all time?",
+        "answer": "Minecraft",
+        "points": 500
+      },
+      {
+        "id": "ab3cd2ac-e116-4b29-b9c3-2fd4135ca401",
+        "question": "What is the name of Mario's brother?",
+        "answer": "Luigi",
+        "points": 200
+      },
+      {
+        "id": "17439d1c-8ac0-4810-8f11-288795cbad52",
+        "question": "Which console is produced by Microsoft?",
+        "answer": "Xbox",
+        "points": 200
+      },
+      {
+        "id": "1d67172d-5d97-48a3-acf7-0ae4e1b522cb",
+        "question": "In what game do you drop from a Battle Bus?",
+        "answer": "Fortnite",
+        "points": 200
+      },
+      {
+        "id": "f469255e-1bc2-4969-8827-be53cd771055",
+        "question": "What does 'NPC' stand for?",
+        "answer": "Non-Playable Character",
+        "points": 400
+      },
+      {
+        "id": "13b30c06-1774-48cd-85d3-424be276fe43",
+        "question": "What company created the PlayStation?",
+        "answer": "Sony",
+        "points": 100
+      },
+      {
+        "id": "7faa1d17-52a1-4d96-8ae6-2d38a00dc61a",
+        "question": "What is the highest tier rank in Valorant?",
+        "answer": "Radiant",
+        "points": 300
+      },
+      {
+        "id": "6fd82e73-a405-474a-8a9d-ab2bdbcc2fbf",
+        "question": "What classic arcade game features a yellow circle eating dots?",
+        "answer": "Pac-Man",
+        "points": 300
+      },
+      {
+        "id": "29b774c9-894f-4c96-8d63-5819077452b8",
+        "question": "What is the blocky universe game created by Roblox Corporation?",
+        "answer": "Roblox",
+        "points": 400
+      },
+      {
+        "id": "2637d3fa-28ac-46fe-ada8-b96a62f5a988",
+        "question": "Which game features characters like Tracer, Genji, and Mercy?",
+        "answer": "Overwatch",
+        "points": 100
+      },
+      {
+        "id": "11165af1-5553-44ab-bfee-956a6b916206",
+        "question": "What is the best-selling video game of all time? (Part 2)",
+        "answer": "Minecraft",
+        "points": 500
+      },
+      {
+        "id": "64669fcf-3f87-4740-8aa5-78b23f8c9ce6",
+        "question": "What is the name of Mario's brother? (Part 2)",
+        "answer": "Luigi",
+        "points": 100
+      },
+      {
+        "id": "9326db63-f6b0-464d-9be5-1b19a6d62cd3",
+        "question": "Which console is produced by Microsoft? (Part 2)",
+        "answer": "Xbox",
+        "points": 400
+      },
+      {
+        "id": "196acb0d-29bf-4f3f-9089-28d886b72b69",
+        "question": "In what game do you drop from a Battle Bus? (Part 2)",
+        "answer": "Fortnite",
+        "points": 300
+      },
+      {
+        "id": "9d14a16f-04ae-41f4-8a92-b4cf4ff836dd",
+        "question": "What does 'NPC' stand for? (Part 2)",
+        "answer": "Non-Playable Character",
+        "points": 400
+      },
+      {
+        "id": "44f0679c-e9de-4f4d-9269-c3745397c494",
+        "question": "What company created the PlayStation? (Part 2)",
+        "answer": "Sony",
+        "points": 500
+      },
+      {
+        "id": "8e692e47-cf3b-4018-a187-a39017706a15",
+        "question": "What is the highest tier rank in Valorant? (Part 2)",
+        "answer": "Radiant",
+        "points": 500
+      },
+      {
+        "id": "099a9b2b-d0d8-4fc1-b2d3-214499ed0508",
+        "question": "What classic arcade game features a yellow circle eating dots? (Part 2)",
+        "answer": "Pac-Man",
+        "points": 200
+      },
+      {
+        "id": "58b80df8-4692-4b1f-b45d-abcfc6b3838b",
+        "question": "What is the blocky universe game created by Roblox Corporation? (Part 2)",
+        "answer": "Roblox",
+        "points": 300
+      },
+      {
+        "id": "1429e49a-af67-46b1-9fb9-a42e3af5d8bd",
+        "question": "Which game features characters like Tracer, Genji, and Mercy? (Part 2)",
+        "answer": "Overwatch",
+        "points": 300
+      }
+    ]
+  },
+  {
+    "id": "fdfe5f95-55ef-4483-bed4-88f208fdb061",
+    "title": "🧠 General Knowledge Mix",
+    "createdAt": "2026-06-23T02:32:59.649Z",
+    "questions": [
+      {
+        "id": "42ea744f-566e-4c9d-af9f-c1dca5dff536",
+        "question": "How many days are in a leap year?",
+        "answer": "366",
+        "points": 300
+      },
+      {
+        "id": "7923cc84-e15b-421c-a23f-d9049e13fdff",
+        "question": "What colors are the five Olympic rings?",
+        "answer": "Blue, yellow, black, green, red",
+        "points": 400
+      },
+      {
+        "id": "a134d376-b14f-4543-9306-5c2eca82e99a",
+        "question": "What is the hardest natural substance?",
+        "answer": "Diamond",
+        "points": 200
+      },
+      {
+        "id": "b526c408-3f91-4151-b220-6fca70dcbb6c",
+        "question": "How many strings does a violin have?",
+        "answer": "Four",
+        "points": 100
+      },
+      {
+        "id": "4ea619a0-baae-4003-9d82-2a3798b911b8",
+        "question": "Which animal is the tallest in the world?",
+        "answer": "Giraffe",
+        "points": 100
+      },
+      {
+        "id": "ff14deaa-c9f9-438f-b791-f095e7dc14b8",
+        "question": "What is the national flower of Japan?",
+        "answer": "Cherry Blossom",
+        "points": 300
+      },
+      {
+        "id": "ed97c41e-2a71-42c0-bb53-d5d2171a4eba",
+        "question": "Who invented the telephone?",
+        "answer": "Alexander Graham Bell",
+        "points": 400
+      },
+      {
+        "id": "d2ce2b2c-ddc8-4b0a-a291-09bf94e21589",
+        "question": "How many continents are there?",
+        "answer": "Seven",
+        "points": 300
+      },
+      {
+        "id": "bfd82659-cea3-4903-83b5-60d69baaacfe",
+        "question": "What is the capital of Australia?",
+        "answer": "Canberra",
+        "points": 500
+      },
+      {
+        "id": "a23616e1-d29f-4fc3-937c-689a659c9b9e",
+        "question": "Which language has the most native speakers?",
+        "answer": "Mandarin Chinese",
+        "points": 100
+      },
+      {
+        "id": "fc4d7c87-102e-444c-a4f3-7e3a6294fbaa",
+        "question": "How many days are in a leap year? (Part 2)",
+        "answer": "366",
+        "points": 300
+      },
+      {
+        "id": "131aa8fc-f556-4643-b1d5-c9976b6743f7",
+        "question": "What colors are the five Olympic rings? (Part 2)",
+        "answer": "Blue, yellow, black, green, red",
+        "points": 500
+      },
+      {
+        "id": "35e274fa-df1b-491d-b6bc-dcf582fbdfd1",
+        "question": "What is the hardest natural substance? (Part 2)",
+        "answer": "Diamond",
+        "points": 400
+      },
+      {
+        "id": "8c12ecb1-14e1-4b52-b276-346300f2086b",
+        "question": "How many strings does a violin have? (Part 2)",
+        "answer": "Four",
+        "points": 500
+      },
+      {
+        "id": "8702ff1a-f7d5-439b-96db-eb51ec7e279f",
+        "question": "Which animal is the tallest in the world? (Part 2)",
+        "answer": "Giraffe",
+        "points": 100
+      },
+      {
+        "id": "776832c9-14ff-48ad-b65c-152783683e10",
+        "question": "What is the national flower of Japan? (Part 2)",
+        "answer": "Cherry Blossom",
+        "points": 100
+      },
+      {
+        "id": "b1cd0abf-5d4c-47e0-8abd-7971bb34fde1",
+        "question": "Who invented the telephone? (Part 2)",
+        "answer": "Alexander Graham Bell",
+        "points": 300
+      },
+      {
+        "id": "a4ee9cc2-aef0-4716-8717-d8ac12164836",
+        "question": "How many continents are there? (Part 2)",
+        "answer": "Seven",
+        "points": 100
+      },
+      {
+        "id": "8be9dc75-4347-4104-aae3-fa1d522ad50a",
+        "question": "What is the capital of Australia? (Part 2)",
+        "answer": "Canberra",
+        "points": 400
+      },
+      {
+        "id": "b38de5a9-7595-4b72-9f9a-e7f23954232a",
+        "question": "Which language has the most native speakers? (Part 2)",
+        "answer": "Mandarin Chinese",
+        "points": 100
+      }
+    ]
+  }
+]
