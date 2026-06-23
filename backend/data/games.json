@@ -1,5 +1,132 @@
 [
   {
+    "id": "3d87efd8-c1a0-4e0a-b110-8b30d7ffd2c0",
+    "title": "Brain Teasers & Riddles",
+    "createdAt": "2026-06-23T08:45:17.298Z",
+    "questions": [
+      {
+        "id": "913eaa3b-70b3-4ce8-ad5d-41460322c34c",
+        "question": "I speak without a mouth and hear without ears. I have no body, but I come alive with wind. What am I?",
+        "answer": "An Echo",
+        "points": 100
+      },
+      {
+        "id": "14e66102-34fb-4d08-a021-1670ab3eb369",
+        "question": "You measure my life in hours and I serve you by expiring. I'm quick when I'm thin and slow when I'm fat. What am I?",
+        "answer": "A Candle",
+        "points": 200
+      },
+      {
+        "id": "e9428088-a5a3-410e-9753-bb98b00938f1",
+        "question": "I have cities, but no houses. I have mountains, but no trees. I have water, but no fish. What am I?",
+        "answer": "A Map",
+        "points": 100
+      },
+      {
+        "id": "1d035a4e-80b6-41b3-901c-5c9314f8d720",
+        "question": "What is seen in the middle of March and April that can't be seen at the beginning or end of either month?",
+        "answer": "The letter 'R'",
+        "points": 300
+      },
+      {
+        "id": "fabc04bf-98d5-4972-8f05-f8e7cf2123ef",
+        "question": "You see a boat filled with people. It has not sunk, but when you look again you don't see a single person on the boat. Why?",
+        "answer": "They were all married",
+        "points": 400
+      },
+      {
+        "id": "c687926b-f31d-4495-b6f0-cc103cae8299",
+        "question": "What word in the English language does the following: the first two letters signify a male, the first three letters signify a female, the first four letters signify a great, while the entire world signifies a great woman.",
+        "answer": "Heroine",
+        "points": 500
+      },
+      {
+        "id": "5202927b-a3ce-4dbf-ab36-705d6d7fcf27",
+        "question": "I come from a mine and get surrounded by wood always. Everyone uses me. What am I?",
+        "answer": "Pencil lead (Graphite)",
+        "points": 200
+      },
+      {
+        "id": "0c2f24bb-7d6f-4d16-9578-e20964965b9e",
+        "question": "What disappears as soon as you say its name?",
+        "answer": "Silence",
+        "points": 100
+      },
+      {
+        "id": "38ccea1a-1645-4c11-b134-85ba103f2497",
+        "question": "I have keys, but no locks and space, and no rooms. You can enter, but you can't go outside. What am I?",
+        "answer": "A Keyboard",
+        "points": 200
+      },
+      {
+        "id": "cb73d4d1-1670-4761-a36b-68f2f6501ffc",
+        "question": "A man dies of old age on his 25 birthday. How is this possible?",
+        "answer": "He was born on February 29th",
+        "points": 300
+      },
+      {
+        "id": "e6187253-643b-4b59-bf01-dc30a1c11578",
+        "question": "What gets wet while drying?",
+        "answer": "A towel",
+        "points": 100
+      },
+      {
+        "id": "a5c83178-bbf3-4aee-b42d-9c9769925576",
+        "question": "How many letters are there in the English alphabet?",
+        "answer": "18 (3 in 'the', 7 in 'English', 8 in 'alphabet')",
+        "points": 500
+      },
+      {
+        "id": "ce3fc2ef-7fbd-4a4d-9213-37327162698a",
+        "question": "What has many teeth, but can't bite?",
+        "answer": "A Comb",
+        "points": 100
+      },
+      {
+        "id": "29bccb81-7ae9-4cbc-91b9-fe6204ac99a8",
+        "question": "What can you hold in your left hand but not in your right?",
+        "answer": "Your right elbow",
+        "points": 400
+      },
+      {
+        "id": "333076d4-aa5e-45bd-b3b6-e09964a8c5d4",
+        "question": "What breaks yet never falls, and what falls yet never breaks?",
+        "answer": "Day breaks and night falls",
+        "points": 500
+      },
+      {
+        "id": "b54caf53-8d90-4490-974c-31aae0ee47f1",
+        "question": "If you drop me I'm sure to crack, but give me a smile and I'll always smile back. What am I?",
+        "answer": "A Mirror",
+        "points": 200
+      },
+      {
+        "id": "992a9d66-fabc-40fe-863f-17874bbdd3fd",
+        "question": "The more of this there is, the less you see. What is it?",
+        "answer": "Darkness",
+        "points": 200
+      },
+      {
+        "id": "eab992d7-954d-42b1-8a97-03425dd74db6",
+        "question": "What has words, but never speaks?",
+        "answer": "A Book",
+        "points": 100
+      },
+      {
+        "id": "586904a4-1af0-41fc-bc38-c94f396ff5b2",
+        "question": "I am an odd number. Take away a letter and I become even. What number am I?",
+        "answer": "Seven",
+        "points": 300
+      },
+      {
+        "id": "c9bb5d2d-918f-493b-9c76-9523013760b3",
+        "question": "What belongs to you, but other people use it more than you?",
+        "answer": "Your name",
+        "points": 200
+      }
+    ]
+  },
+  {
     "id": "61ef494e-b36f-497f-b3c9-45795fd2e6c8",
     "title": "🌍 Ultimate Geography",
     "createdAt": "2026-06-23T06:42:59.647Z",
